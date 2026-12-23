@@ -1,0 +1,58 @@
+{
+  "config_entries": {
+    "units": {
+      "label": "Emittenti da mostrare",
+      "description": "Quella nella lingua del tuo server viene per prima."
+    },
+    "live_format": {
+      "label": "Formato delle stazioni in diretta",
+      "description": "AAC suona meglio, MP3 è più vicino alla diretta."
+    },
+    "sync_stations": {
+      "label": "Aggiungi le stazioni in diretta alla libreria"
+    }
+  },
+  "media": {
+    "folder": {
+      "live": {
+        "name": "📻 In diretta"
+      },
+      "on_now": {
+        "name": "⏮️ In onda ora, dall'inizio"
+      },
+      "news": {
+        "name": "📰 Ultime notizie"
+      },
+      "trending": {
+        "name": "📈 In tendenza"
+      },
+      "catch_up": {
+        "name": "⏪ Le ultime sei ore"
+      },
+      "shows": {
+        "name": "🎙️ Programmi e podcast A-Z"
+      },
+      "topics": {
+        "name": "🗂️ Temi"
+      },
+      "most_played": {
+        "name": "🏆 I più ascoltati"
+      }
+    },
+    "recommendations": {
+      "on_now": {
+        "name": "In onda ora, dall'inizio"
+      },
+      "news": {
+        "name": "Le ultime notizie dalla Svizzera"
+      },
+      "trending": {
+        "name": "In tendenza alla radio svizzera"
+      }
+    }
+  },
+  "manifest": {
+    "name": "Heidi",
+    "description": "La radio della Svizzera: dirette, notizie, programmi e podcast di RSI, SRF, RTS e RTR in quattro lingue, con Radio Swiss Pop, Classic e Jazz. Riascolta dall'inizio il programma in onda, o le ultime sei ore. Non ufficiale, non affiliato alla SRG SSR."
+  }
+}

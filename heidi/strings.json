@@ -1,0 +1,58 @@
+{
+  "config_entries": {
+    "units": {
+      "label": "Broadcasters to show",
+      "description": "The one in the language of your server comes first."
+    },
+    "live_format": {
+      "label": "Format of the live stations",
+      "description": "AAC sounds better, MP3 starts closer to live."
+    },
+    "sync_stations": {
+      "label": "Add the live stations to the library"
+    }
+  },
+  "media": {
+    "folder": {
+      "live": {
+        "name": "📻 Live"
+      },
+      "on_now": {
+        "name": "⏮️ On air now, from the start"
+      },
+      "news": {
+        "name": "📰 Latest news"
+      },
+      "trending": {
+        "name": "📈 Trending"
+      },
+      "catch_up": {
+        "name": "⏪ The last six hours"
+      },
+      "shows": {
+        "name": "🎙️ Shows and podcasts A-Z"
+      },
+      "topics": {
+        "name": "🗂️ Topics"
+      },
+      "most_played": {
+        "name": "🏆 Most played"
+      }
+    },
+    "recommendations": {
+      "on_now": {
+        "name": "On air now, from the start"
+      },
+      "news": {
+        "name": "The latest news of Switzerland"
+      },
+      "trending": {
+        "name": "Trending on Swiss radio"
+      }
+    }
+  },
+  "manifest": {
+    "name": "Heidi",
+    "description": "The radio of Switzerland: live stations, news, shows and podcasts of RSI, SRF, RTS and RTR in four languages, with Radio Swiss Pop, Classic and Jazz. Start the programme on air from its beginning, or play the last six hours again. Unofficial, not affiliated with SRG SSR."
+  }
+}

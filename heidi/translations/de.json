@@ -1,0 +1,58 @@
+{
+  "config_entries": {
+    "units": {
+      "label": "Angezeigte Sender",
+      "description": "Der Sender in der Sprache deines Servers steht zuerst."
+    },
+    "live_format": {
+      "label": "Format der Livesender",
+      "description": "AAC klingt besser, MP3 ist näher an der Livesendung."
+    },
+    "sync_stations": {
+      "label": "Livesender zur Bibliothek hinzufügen"
+    }
+  },
+  "media": {
+    "folder": {
+      "live": {
+        "name": "📻 Live"
+      },
+      "on_now": {
+        "name": "⏮️ Jetzt auf Sendung, von Anfang an"
+      },
+      "news": {
+        "name": "📰 Neueste Nachrichten"
+      },
+      "trending": {
+        "name": "📈 Im Trend"
+      },
+      "catch_up": {
+        "name": "⏪ Die letzten sechs Stunden"
+      },
+      "shows": {
+        "name": "🎙️ Sendungen und Podcasts A-Z"
+      },
+      "topics": {
+        "name": "🗂️ Themen"
+      },
+      "most_played": {
+        "name": "🏆 Meistgehört"
+      }
+    },
+    "recommendations": {
+      "on_now": {
+        "name": "Jetzt auf Sendung, von Anfang an"
+      },
+      "news": {
+        "name": "Die neuesten Nachrichten der Schweiz"
+      },
+      "trending": {
+        "name": "Im Trend am Schweizer Radio"
+      }
+    }
+  },
+  "manifest": {
+    "name": "Heidi",
+    "description": "Das Radio der Schweiz: Livesender, Nachrichten, Sendungen und Podcasts von RSI, SRF, RTS und RTR in vier Sprachen, dazu Radio Swiss Pop, Classic und Jazz. Starte die laufende Sendung von Anfang an oder höre die letzten sechs Stunden nach. Inoffiziell, nicht mit der SRG SSR verbunden."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "music",
+  "domain": "heidi",
+  "stage": "beta",
+  "name": "Heidi",
+  "description": "The radio of Switzerland: live stations, news, shows and podcasts of RSI, SRF, RTS and RTR in four languages, with Radio Swiss Pop, Classic and Jazz. Start the programme on air from its beginning, or play the last six hours again. Unofficial, not affiliated with SRG SSR.",
+  "codeowners": [
+    "@massan71"
+  ],
+  "provides": [
+    "radio",
+    "podcast"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/massan71/heidi#readme",
+  "multi_instance": false,
+  "icon": "radio"
+}
